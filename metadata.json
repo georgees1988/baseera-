@@ -1,0 +1,1 @@
+{"name":"بصيرة - الفحص المبدئي للعين بالذكاء الاصطناعي","description":"تطبيق ويب طبي باللغة العربية لتحليل صور العين بالذكاء الاصطناعي والرؤية الحاسوبية، واكتشاف المؤشرات الأولية مع التحديد البصري والتوصيات الإرشادية.","requestFramePermissions":["camera"],"majorCapabilities":["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]}
