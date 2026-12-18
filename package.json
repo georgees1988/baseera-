@@ -1,7 +1,8 @@
 {
-  "name": "react-example",
+  "name": "baseera-eye-screening",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
+  "description": "بصيرة — تطبيق ويب طبي باللغة العربية للفحص البصري المبدئي للعين بالذكاء الاصطناعي",
   "type": "module",
   "scripts": {
     "dev": "tsx server.ts",
